@@ -27,8 +27,8 @@ class EBike(Vehicle):
         print(f"{self._name} 鸣笛：铃铃铃！")
 
 if __name__ == "__main__":
-    my_car = Car("汽车")
-    my_ebike = EBike("电动车")
+    my_car = Car("白比亚迪")
+    my_ebike = EBike("九号")
 
     print(my_car.get_info())    
     print(my_ebike.get_info())  
